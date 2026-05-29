@@ -1,0 +1,90 @@
+.paragrafo{
+    padding: 20px;
+
+    border-radius: 10px;
+
+    background-color: #9544dc;
+    
+    text-align: center;
+}
+
+#menu {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    margin-bottom: 30px;
+}
+
+.botao-menu {
+    padding: 12px 20px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background-color: #f2f1f1;
+
+    color: rgb(106, 1, 243);
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.botao-menu:hover {
+    background-color: #0077ff;
+
+    transform: scale(1.05);
+}
+
+.botao-menu {
+    padding: 12px 20px;
+
+    border-radius: 8px;
+
+    background-color: #222;
+
+    color: rgb(193, 125, 248);
+
+    text-decoration: none;
+
+    font-size: 16px;
+
+    transition: 0.3s;
+}
+
+.botao-menu:hover {
+    background-color: #460075;
+}
+
+#conteudo {
+    display: flex;
+
+    justify-content: center;
+
+    margin-top: 50px;
+}
+
+.card {
+
+    width: 300px;
+
+    padding: 20px;
+    
+    border-radius: 10px;
+
+    background-color: #5d129b;
+
+    box-shadow: 0 0 10px rgb(247, 228, 228);
+
+    text-align: center;
+}
+
+.card h2 {
+    margin-bottom: 10px;
+}
